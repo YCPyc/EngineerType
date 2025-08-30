@@ -108,7 +108,6 @@ export default function QuizScreen({
                       </div>
                       <div className="text-left">
                         <p className="font-medium text-accent-foreground">{answer.text}</p>
-                        <p className="text-sm text-muted-foreground mt-1">{getPointsText(answer.points)}</p>
                       </div>
                     </div>
                   </Button>
