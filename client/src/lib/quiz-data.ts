@@ -1,5 +1,17 @@
 import { QuizQuestion, PersonalityType } from './quiz-types';
 
+// Import generated cartoon images
+import question1Image from '@assets/generated_images/Morning_coffee_coding_start_a13e0994.png';
+import question2Image from '@assets/generated_images/Daily_standup_meeting_cartoon_1b5144bc.png';
+import question3Image from '@assets/generated_images/Vague_feature_request_confusion_6aeb4103.png';
+import question4Image from '@assets/generated_images/Unexpected_coding_error_surprise_4955ef7e.png';
+import question5Image from '@assets/generated_images/Code_review_messy_code_82b9b5f9.png';
+import question6Image from '@assets/generated_images/Engineering_lunch_break_styles_1af2fe94.png';
+import question7Image from '@assets/generated_images/Last_minute_demo_request_53a05424.png';
+import question8Image from '@assets/generated_images/Evening_production_bug_crisis_30a2b346.png';
+import question9Image from '@assets/generated_images/End_of_day_cleanup_5ad425f0.png';
+import question10Image from '@assets/generated_images/Happy_engineer_day_end_bdc3c81e.png';
+
 export const quizQuestions: QuizQuestion[] = [
   {
     time: 'morning',
@@ -7,6 +19,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Morning',
     icon: 'fas fa-coffee',
     question: "You start your day with a fresh cup of coffee. What's the first thing you do?",
+    image: question1Image,
     answers: [
       { 
         text: "Open your IDE and jump into coding features", 
@@ -40,6 +53,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Morning',
     icon: 'fas fa-microphone',
     question: "Daily stand-up meeting begins. You…",
+    image: question2Image,
     answers: [
       { 
         text: "Keep it short and update only what's shipping today", 
@@ -73,6 +87,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Morning',
     icon: 'fas fa-lightbulb',
     question: "Your manager gives you a vague new feature request. You…",
+    image: question3Image,
     answers: [
       { 
         text: "Code a quick prototype right away", 
@@ -106,6 +121,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Afternoon',
     icon: 'fas fa-bug',
     question: "You're in the zone coding when you hit an unexpected error. You…",
+    image: question4Image,
     answers: [
       { 
         text: "Hack around it to keep progress moving", 
@@ -139,6 +155,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Afternoon',
     icon: 'fas fa-code-branch',
     question: "A teammate submits messy code for review. You…",
+    image: question5Image,
     answers: [
       { 
         text: "Fix the worst parts quickly and merge", 
@@ -172,6 +189,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Afternoon',
     icon: 'fas fa-utensils',
     question: "Lunch break! What's your style?",
+    image: question6Image,
     answers: [
       { 
         text: "Grab something fast and eat at your desk", 
@@ -205,6 +223,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Afternoon',
     icon: 'fas fa-presentation',
     question: "After lunch, product wants a quick demo for leadership tomorrow. You…",
+    image: question7Image,
     answers: [
       { 
         text: "Build a scrappy MVP in record time", 
@@ -238,6 +257,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Evening',
     icon: 'fas fa-exclamation-triangle',
     question: "It's 5:30pm and a production bug appears. You…",
+    image: question8Image,
     answers: [
       { 
         text: "Patch it immediately and redeploy", 
@@ -271,6 +291,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Evening',
     icon: 'fas fa-broom',
     question: "Before wrapping up, you clean your workspace. What do you do?",
+    image: question9Image,
     answers: [
       { 
         text: "Close laptop — done is better than perfect", 
@@ -304,6 +325,7 @@ export const quizQuestions: QuizQuestion[] = [
     timeLabel: 'Evening',
     icon: 'fas fa-heart',
     question: "At the end of the day, what makes you happiest?",
+    image: question10Image,
     answers: [
       { 
         text: "Shipping something new", 

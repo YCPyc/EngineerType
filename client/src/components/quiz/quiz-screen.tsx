@@ -18,6 +18,15 @@ export default function QuizScreen({
   const currentQuestion = quizQuestions[quizState.currentQuestion];
   const progress = ((quizState.currentQuestion + 1) / quizQuestions.length) * 100;
 
+  // Safety check to prevent crashes
+  if (!currentQuestion) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <p>Loading question...</p>
+      </div>
+    );
+  }
+
   const handleAnswerSelect = (answerIndex: number) => {
     const selectedAnswer = currentQuestion.answers[answerIndex];
     
@@ -48,11 +57,6 @@ export default function QuizScreen({
     }, 300);
   };
 
-  const getPointsText = (points: Record<string, number>) => {
-    return Object.entries(points)
-      .map(([key, value]) => `+${value} ${key.charAt(0).toUpperCase() + key.slice(1)}`)
-      .join(', ');
-  };
 
   return (
     <div className="min-h-screen p-4">
@@ -84,8 +88,13 @@ export default function QuizScreen({
             <CardContent className="p-8">
               <div className="text-center mb-8">
                 {/* Question illustration */}
-                <div className="w-24 h-24 mx-auto mb-6 bg-muted rounded-full flex items-center justify-center">
-                  <i className={`${currentQuestion.icon} text-3xl text-primary`}></i>
+                <div className="w-48 h-48 mx-auto mb-6 rounded-xl overflow-hidden shadow-lg animate-bounce-gentle">
+                  <img 
+                    src={currentQuestion.image} 
+                    alt={`Illustration for: ${currentQuestion.question}`}
+                    className="w-full h-full object-cover"
+                    data-testid={`image-question-${quizState.currentQuestion + 1}`}
+                  />
                 </div>
                 <h2 className="text-2xl font-bold text-foreground mb-4">
                   {currentQuestion.question}

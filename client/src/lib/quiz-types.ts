@@ -12,6 +12,7 @@ export interface QuizQuestion {
   icon: string;
   question: string;
   answers: QuizAnswer[];
+  image: string;
 }
 
 export interface QuizScores {
