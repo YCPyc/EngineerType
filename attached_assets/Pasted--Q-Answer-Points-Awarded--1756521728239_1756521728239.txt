@@ -1,0 +1,42 @@
+| Q#                                | Answer                           | Points Awarded                  |
+| --------------------------------- | -------------------------------- | ------------------------------- |
+| **Q1** (Morning – first task)     | Jump into coding                 | +1 Builder, +1 Practical        |
+|                                   | Review design docs               | +1 Designer, +1 Perfectionist   |
+|                                   | Check bug reports                | +1 Debugger, +1 Specialist      |
+|                                   | Check Slack/help others          | +1 Collaborator, +1 Generalist  |
+| **Q2** (Stand-up)                 | Keep it short, focus on shipping | +1 Builder, +1 Practical        |
+|                                   | Ask long-term arch questions     | +1 Designer, +1 Perfectionist   |
+|                                   | Share debugging insight          | +1 Debugger, +1 Specialist      |
+|                                   | Offer to pair program            | +1 Collaborator, +1 Generalist  |
+| **Q3** (Vague feature request)    | Quick prototype                  | +1 Builder, +1 Generalist       |
+|                                   | Design plan before coding        | +1 Designer, +1 Perfectionist   |
+|                                   | Probe edge cases                 | +1 Debugger, +1 Specialist      |
+|                                   | Suggest brainstorming            | +1 Collaborator, +1 Team Player |
+| **Q4** (Unexpected error)         | Hack around it                   | +1 Builder, +1 Practical        |
+|                                   | Refactor approach                | +1 Designer, +1 Perfectionist   |
+|                                   | Methodical debugging             | +1 Debugger, +1 Specialist      |
+|                                   | Rubber-duck w/ teammate          | +1 Collaborator, +1 Team Player |
+| **Q5** (Messy code review)        | Quick fixes + merge              | +1 Builder, +1 Practical        |
+|                                   | Suggest cleaner pattern          | +1 Designer, +1 Perfectionist   |
+|                                   | Hunt for hidden bugs             | +1 Debugger, +1 Specialist      |
+|                                   | Leave guiding comments           | +1 Collaborator, +1 Mentor      |
+| **Q6** (Lunch break style)        | Eat at desk, quick               | +1 Practical, +1 Solo           |
+|                                   | Sketch ideas                     | +1 Designer, +1 Perfectionist   |
+|                                   | Think about bug                  | +1 Debugger                     |
+|                                   | Eat w/ teammates                 | +1 Collaborator                 |
+| **Q7** (Demo request)             | Build scrappy MVP                | +1 Builder, +1 Generalist       |
+|                                   | Write structured doc             | +1 Designer, +1 Perfectionist   |
+|                                   | Warn about risks/bugs            | +1 Debugger, +1 Specialist      |
+|                                   | Rally team to split tasks        | +1 Collaborator, +1 Team Player |
+| **Q8** (Prod bug at 5:30pm)       | Patch & deploy                   | +1 Builder, +1 Practical        |
+|                                   | Log for tomorrow                 | +1 Designer, +1 Specialist      |
+|                                   | Stay late to root-cause          | +1 Debugger, +1 Perfectionist   |
+|                                   | Call teammate to fix             | +1 Collaborator, +1 Team Player |
+| **Q9** (End of day cleanup)       | Close laptop                     | +1 Builder, +1 Practical        |
+|                                   | Refactor before commit           | +1 Designer, +1 Perfectionist   |
+|                                   | Double-check logs/tests          | +1 Debugger, +1 Specialist      |
+|                                   | Write handoff notes              | +1 Collaborator, +1 Generalist  |
+| **Q10** (What makes you happiest) | Shipping something               | +1 Builder                      |
+|                                   | Elegant scalable designs         | +1 Designer                     |
+|                                   | Solving tricky bug               | +1 Debugger                     |
+|                                   | Helping teammates succeed        | +1 Collaborator                 |

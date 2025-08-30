@@ -1,0 +1,113 @@
+Morning (3 Qs)
+
+Afternoon (4 Qs)
+
+Evening (3 Qs)
+
+Each decision adds points to categories.
+
+🌅 Morning
+
+Q1. You start your day with a fresh cup of coffee. What’s the first thing you do?
+
+🚀 Open your IDE and jump into coding features. (+1 Builder, +1 Practical)
+
+📐 Review design docs and sketch out system changes. (+1 Designer, +1 Perfectionist)
+
+🔍 Check bug reports and triage critical issues. (+1 Debugger, +1 Specialist)
+
+🤝 Hop into Slack and see what teammates need help with. (+1 Collaborator, +1 Generalist)
+
+Q2. Daily stand-up meeting begins. You…
+
+Keep it short and update only what’s shipping today. (+1 Builder, +1 Practical)
+
+Ask clarifying questions about long-term architecture. (+1 Designer, +1 Perfectionist)
+
+Share a debugging insight you found late last night. (+1 Debugger, +1 Specialist)
+
+Offer to pair program with a teammate who’s stuck. (+1 Collaborator, +1 Generalist)
+
+Q3. Your manager gives you a vague new feature request. You…
+
+Code a quick prototype right away. (+1 Builder, +1 Generalist)
+
+Write a detailed design plan before coding. (+1 Designer, +1 Perfectionist)
+
+Ask probing questions to uncover tricky edge cases. (+1 Debugger, +1 Specialist)
+
+Suggest a brainstorming workshop with teammates. (+1 Collaborator, +1 Team Player)
+
+☀️ Afternoon
+
+Q4. You’re in the zone coding when you hit an unexpected error. You…
+
+Hack around it to keep progress moving. (+1 Builder, +1 Practical)
+
+Pause and refactor your approach from scratch. (+1 Designer, +1 Perfectionist)
+
+Methodically debug until you isolate the root cause. (+1 Debugger, +1 Specialist)
+
+Ask a teammate to rubber-duck with you. (+1 Collaborator, +1 Team Player)
+
+Q5. A teammate submits messy code for review. You…
+
+Fix the worst parts quickly and merge. (+1 Builder, +1 Practical)
+
+Suggest a cleaner design pattern. (+1 Designer, +1 Perfectionist)
+
+Look for hidden bugs in the code. (+1 Debugger, +1 Specialist)
+
+Leave collaborative comments to guide them. (+1 Collaborator, +1 Mentor)
+
+Q6. Lunch break! What’s your style?
+
+Grab something fast and eat at your desk. (+1 Practical, +1 Solo)
+
+Sketch ideas in your notebook over lunch. (+1 Designer, +1 Perfectionist)
+
+Keep thinking about that bug you couldn’t solve. (+1 Debugger)
+
+Eat with teammates and talk shop. (+1 Collaborator)
+
+Q7. After lunch, product wants a quick demo for leadership tomorrow. You…
+
+Build a scrappy MVP in record time. (+1 Builder, +1 Generalist)
+
+Insist on preparing a structured design doc. (+1 Designer, +1 Perfectionist)
+
+Warn them about risks and possible bugs. (+1 Debugger, +1 Specialist)
+
+Rally the team to split tasks and prep together. (+1 Collaborator, +1 Team Player)
+
+🌇 Evening
+
+Q8. It’s 5:30pm and a production bug appears. You…
+
+Patch it immediately and redeploy. (+1 Builder, +1 Practical)
+
+Log/document carefully for tomorrow’s fix. (+1 Designer, +1 Specialist)
+
+Stay late to root-cause it fully. (+1 Debugger, +1 Perfectionist)
+
+Jump on a call with teammates to solve it together. (+1 Collaborator, +1 Team Player)
+
+Q9. Before wrapping up, you clean your workspace. What do you do?
+
+Close laptop — done is better than perfect. (+1 Builder, +1 Practical)
+
+Refactor code a little before committing. (+1 Designer, +1 Perfectionist)
+
+Double-check logs/tests one more time. (+1 Debugger, +1 Specialist)
+
+Write handoff notes for teammates. (+1 Collaborator, +1 Generalist)
+
+Q10. At the end of the day, what makes you happiest?
+
+🚀 Shipping something new. (+1 Builder)
+
+🏛 Elegant, scalable designs. (+1 Designer)
+
+🔍 Solving that one tricky bug. (+1 Debugger)
+
+🤝 Helping teammates succeed. (+1 Collaborator)
